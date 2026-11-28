@@ -96,3 +96,7 @@ authentication data in a public repository.
 Week 1 implements log reading, regular-expression parsing, structured record
 storage, summary counts, and malformed-line handling. Brute-force detection
 using thresholds and time windows is planned for Week 2.
+
+## Output Screenshot
+
+![LogSentry Summary](screenshots/summary.png)
