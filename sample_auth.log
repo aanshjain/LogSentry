@@ -61,3 +61,8 @@ this is not a valid authentication log line
 2026-11-28 09:19:39 | user=dev | ip=192.168.1.52 | status=FAILED
 2026-11-28 09:19:46 | user=rahul | ip=192.168.1.25 | status=SUCCESS
 2026-11-28 09:19:53 | user=neha | ip=192.168.1.88 | status=SUCCESS
+2026-11-28 10:00:00 | user=testuser | ip=192.168.1.99 | status=FAILED
+2026-11-28 10:00:20 | user=testuser | ip=192.168.1.99 | status=FAILED
+2026-11-28 10:00:40 | user=testuser | ip=192.168.1.99 | status=FAILED
+2026-11-28 10:01:00 | user=testuser | ip=192.168.1.99 | status=FAILED
+2026-11-28 10:01:20 | user=testuser | ip=192.168.1.99 | status=FAILED

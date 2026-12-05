@@ -97,6 +97,35 @@ Week 1 implements log reading, regular-expression parsing, structured record
 storage, summary counts, and malformed-line handling. Brute-force detection
 using thresholds and time windows is planned for Week 2.
 
+<<<<<<< HEAD
 ## Output Screenshot
 
 ![LogSentry Summary](screenshots/summary.png)
+=======
+
+## Week 2 - Brute-force Detection
+
+### Features
+- Detects repeated failed login attempts per IP.
+- Uses a sliding time window for detection.
+- Configurable threshold and time window.
+- Displays top 5 IPs by failed login count.
+- Displays top 5 usernames by failed login count.
+- Generates alerts for suspicious IP addresses.
+- Includes automated tests using pytest.
+
+### Detection Configuration
+
+- Failure threshold: 5 attempts
+- Time window: 2 minutes
+
+### Running Tests
+
+```bash
+python3 -m pytest -v
+```
+
+### Test Results
+
+6 automated tests passed successfully.
+>>>>>>> abc4fd0 (Complete Week 2 brute force detection)
